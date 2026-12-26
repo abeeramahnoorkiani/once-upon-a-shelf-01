@@ -1,0 +1,378 @@
+
+
+/* ONCE UPON A SHELF */
+/* Celestial Literary Theme */
+
+
+/* GENERAL STYLING */
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #FFF3F7;
+    color: #3D2645;
+    font-family: Georgia, serif;
+}
+
+main {
+    max-width: 1100px;
+    margin: auto;
+    padding: 30px;
+    background-color: #FFFAFC;
+}
+
+h1, h2, h3, h4 {
+    font-family: Georgia, serif;
+}
+
+h2 {
+    color: #3D2645;
+}
+
+h3 {
+    color: #C9184A;
+}
+
+p {
+    line-height: 1.7;
+}
+
+
+/* HEADER */
+
+header {
+    background-color: #3D2645;
+    color: white;
+    text-align: center;
+    padding: 35px 15px;
+}
+
+header h1 {
+    color: #F49CBB;
+    font-size: 38px;
+    margin-bottom: 10px;
+}
+
+header p {
+    color: #FBB02D;
+    font-style: italic;
+}
+
+
+/* NAVIGATION BAR */
+
+nav {
+    background-color: #C9184A;
+    text-align: center;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+    font-size: 15px;
+}
+
+nav a:hover {
+    color: #FBB02D;
+}
+
+
+/* HOME PAGE */
+
+.hero {
+    background-color: #F49CBB;
+    text-align: center;
+    padding: 65px 25px;
+    border-radius: 12px;
+}
+
+.hero h2 {
+    color: #3D2645;
+    font-size: 38px;
+}
+
+.hero p {
+    color: #3D2645;
+    font-size: 17px;
+}
+
+.small-heading {
+    color: #C9184A;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
+
+.shop-button {
+    display: inline-block;
+    background-color: #C9184A;
+    color: white;
+    text-decoration: none;
+    padding: 13px 25px;
+    border-radius: 25px;
+    margin-top: 15px;
+}
+
+.shop-button:hover {
+    background-color: #3D2645;
+}
+
+.welcome {
+    text-align: center;
+    padding: 35px 15px;
+}
+
+.featured {
+    text-align: center;
+    padding: 30px 10px;
+}
+
+.book-list {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.quote {
+    background-color: #03045E;
+    color: white;
+    text-align: center;
+    padding: 35px;
+    margin-top: 35px;
+    border-radius: 12px;
+}
+
+.quote h2 {
+    color: #FBB02D;
+}
+
+
+/* PRODUCTS PAGE */
+
+.page-heading {
+    text-align: center;
+    padding: 25px;
+}
+
+.products {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    padding: 20px;
+}
+
+.product-card {
+    background-color: #FCE1EA;
+    width: 220px;
+    padding: 18px;
+    text-align: center;
+    border-radius: 12px;
+    border: 1px solid #F49CBB;
+}
+
+.product-card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.product-card h3 {
+    color: #C9184A;
+}
+
+.product-card h4 {
+    color: #3D2645;
+}
+
+.product-card p {
+    font-size: 14px;
+}
+
+.genre-section {
+    margin-top: 45px;
+    padding-bottom: 25px;
+    border-bottom: 2px solid #F49CBB;
+}
+
+.genre-section > h2 {
+    font-size: 27px;
+    text-align: center;
+    color: #3D2645;
+}
+
+.genre-section > p {
+    text-align: center;
+    color: #6D526F;
+}
+
+.genre-section .products {
+    padding: 10px;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+}
+
+
+/* GALLERY PAGE */
+
+.gallery {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    padding: 25px;
+}
+
+.gallery-item {
+    background-color: #E5F3F8;
+    padding: 15px;
+    width: 280px;
+    text-align: center;
+    border-radius: 12px;
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.gallery-item p {
+    color: #3D2645;
+}
+
+
+/* CONTACT PAGE */
+
+.contact-info {
+    background-color: #E5F3F8;
+    padding: 25px;
+    border-radius: 12px;
+    margin-bottom: 25px;
+}
+
+.contact-form {
+    background-color: #FCE1EA;
+    padding: 25px;
+    border-radius: 12px;
+}
+
+.contact-form label {
+    display: block;
+    margin-top: 15px;
+}
+
+
+/* REGISTRATION PAGE */
+
+.register-form {
+    background-color: #FCE1EA;
+    padding: 30px;
+    border-radius: 12px;
+    max-width: 550px;
+    margin: auto;
+}
+
+.register-form label {
+    display: block;
+    margin-top: 15px;
+}
+
+
+/* FORM ELEMENTS */
+
+input, textarea, select {
+    width: 100%;
+    padding: 12px;
+    margin-top: 8px;
+    border: 1px solid #89C2D9;
+    border-radius: 6px;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+textarea {
+    height: 120px;
+}
+
+button {
+    background-color: #C9184A;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    margin-top: 15px;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #3D2645;
+}
+
+
+/* FOOTER */
+
+footer {
+    background-color: #3D2645;
+    color: white;
+    text-align: center;
+    padding: 22px;
+}
+
+footer p {
+    margin: 5px;
+}
+
+
+/* MOBILE RESPONSIVENESS */
+
+@media screen and (max-width: 600px) {
+
+    header h1 {
+        font-size: 28px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 7px;
+    }
+
+    main {
+        padding: 15px;
+    }
+
+    .hero {
+        padding: 40px 15px;
+    }
+
+    .hero h2 {
+        font-size: 28px;
+    }
+
+    .products {
+        padding: 10px;
+    }
+
+    .product-card {
+        width: 100%;
+    }
+
+    .gallery-item {
+        width: 100%;
+    }
+
+    .book-list {
+        flex-direction: column;
+    }
+
+    .register-form {
+        padding: 18px;
+    }
+
+}
